@@ -67,3 +67,7 @@ Only aggregate financial totals and sanitized technical evidence are published.
 5. Reconcile funds and publish a monthly update.
 
 Questions and constructive scrutiny are welcome. Repetitive promotion, automated spending requests, manipulation, and credential solicitation are not.
+
+## OmniGent v2.0 restart
+
+[Kit-transfer pilot and first practice item](evaluation/v2-kit-pilot.md)
